@@ -1,6 +1,8 @@
 **09/03/2018** 
 
-**1 - CADASTRO DE USUÁRIO** 
+**1 - CADASTRO DE USUÁRIO e LOGIN**
+ 
+1.0 - Criar estrutura de dados do sistema 
 
 1.1 - Criar layout tela cadastro de usuário
 
@@ -10,30 +12,34 @@
 
 1.4 - Persistência cadastro de usuário
 
+1.5 - Criar layout Tela Login
+
+1.6 - Validação dos campos
+
+1.7 - Criar evento no login 
+
+1.8 - Efetuar login 
+
+
+
+
 **23/03/2018** 
 
-**2 - LOGIN**
+**2- ALTERAR SENHA**
 
-2.1 - Criar layout Tela Login
+2.1 - Criar layout tela cadastro de usuário
 
-2.2 - Validação dos campos
+2.2 - Validação nos Campos	
 
-2.3 - Criar evento no login 
+2.3 - Criar Evento no botão alterar senha	
 
-2.4 - Efetuar login 
+2.4 - Comunicação com o back-end e atualização das informações no banco
 
 
 **13/04/2018**
 
-**3 - ALTERAR SENHA**
+**3 - **
 
-3.1 - Criar layout tela cadastro de usuário
-
-3.2 - Validação nos Campos	
-
-3.3 - Criar Evento no botão alterar senha	
-
-3.4 - Comunicação com o back-end e atualização das informações no banco
 
 **27/04/2018**
 
@@ -41,7 +47,8 @@
 
 **11/05/2018**
 
-**5 - **
+**5- **
+
 
 **25/05/2018**
 
