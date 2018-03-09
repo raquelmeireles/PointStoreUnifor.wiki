@@ -49,7 +49,7 @@
 
 **27/04/2018**
 
-**4 - TELA NEGOCIAÇÃO  **
+**4 - TELA NEGOCIAÇÃO**
 
 4.1 - Criar layout tela negociação 
 
@@ -63,7 +63,7 @@
 
 **11/05/2018**
 
-**5- HISTÓRICO TRANSAÇÕES  **
+**5- HISTÓRICO TRANSAÇÕES **
 
 5.1 - Criar layout tela histórico de compras ou vendas de milhas 
 
