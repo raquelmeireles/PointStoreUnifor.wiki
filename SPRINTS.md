@@ -21,8 +21,6 @@
 1.8 - Efetuar login 
 
 
-
-
 **23/03/2018** 
 
 **2- ALTERAR SENHA**
@@ -38,27 +36,66 @@
 
 **13/04/2018**
 
-**3 - **
+**3 - Vender milhas **
+
+3.1 -  Criar layout tela Vender milhas 
+
+3.2 -  Validação dos campos
+
+3.3 - Criar evento no botão anunciar milhas
+
+3.4 - Persistência do anuncio de venda de milhas
 
 
 **27/04/2018**
 
-**4 - **
+**4 - Tela negociação  **
+
+4.1 - Criar layout tela negociação 
+
+4.2 - Criar evento fazer oferta
+
+4.3 - Criar evento botão aceitar negociação
+
+4.4 - Criar evento botão recusar negociação
+ 
+4.5 - Criar evento prosseguir 
 
 **11/05/2018**
 
-**5- **
+**5- Histórico transações  **
+
+5.1 - Criar layout tela histórico de compras ou vendas de milhas 
+
+5.2 - Criar filtro para relatório
+
+5.3 - criar evento botão buscar 
+ 
+5.4 - listar histórico de transações na aplicação
 
 
 **25/05/2018**
 
-**6 - **
+**6 Emissão de passagem  - **
+
+6.1 - Criar Layout Tela Emissão passagem 
+ 
+6.2 - Validar campos 
+
+6.3 - criar evento botão enviar informação
+
 
 **08/06/2018**
 
-**7 - **
+**7 - Pagamento  **
 
+7.1 - Criar layout da tela pagamento
 
+7.2
+
+7.3
+
+7.4
 
 
 
