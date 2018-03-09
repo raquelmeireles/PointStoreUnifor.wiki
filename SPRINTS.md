@@ -36,7 +36,7 @@
 
 **13/04/2018**
 
-**3 - Vender milhas **
+**3 - VENDER MILHAS **
 
 3.1 -  Criar layout tela Vender milhas 
 
@@ -49,7 +49,7 @@
 
 **27/04/2018**
 
-**4 - Tela negociação  **
+**4 - TELA NEGOCIAÇÃO  **
 
 4.1 - Criar layout tela negociação 
 
@@ -63,7 +63,7 @@
 
 **11/05/2018**
 
-**5- Histórico transações  **
+**5- HISTÓRICO TRANSAÇÕES  **
 
 5.1 - Criar layout tela histórico de compras ou vendas de milhas 
 
@@ -76,7 +76,7 @@
 
 **25/05/2018**
 
-**6 Emissão de passagem  - **
+**6 EMISSÃO DE PASSAGEM - **
 
 6.1 - Criar Layout Tela Emissão passagem 
  
@@ -87,7 +87,7 @@
 
 **08/06/2018**
 
-**7 - Pagamento  **
+**7 - PAGAMENTO  **
 
 7.1 - Criar layout da tela pagamento
 
